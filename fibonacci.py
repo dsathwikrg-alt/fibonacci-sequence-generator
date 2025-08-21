@@ -1,26 +1,22 @@
-import sys
-import sysconfig
-
 # Algorithm is ::
 
 # 1. Define a function to accept an Integer and returns a list
 # 2. if num is 5 then seq is: 0,1,1,2,3
 
-result = list[int]
-def fibonacci_seq(input_num: int) -> result:
+def fibonacci_seq(input_num: int) -> list[int]:
 
     number = input_num
 
     if number<0:
         # fibonacci = f"Fibonacci can't be find for NEGATIVE Numbers"
         # print(fibonacci)
-        return ValueError("Number less than 0: Fibonacci can't be find for negative numbers")
+        raise ValueError("Number less than 0: Fibonacci can't be find for negative numbers")
 
     elif number == 0:
-        result = 0
+        result = []
         return result
     elif number == 1:
-        result = [0,1]
+        result = [0]
         return result
     else:
         result=[0,1]
